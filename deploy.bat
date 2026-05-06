@@ -1,0 +1,1 @@
+adk deploy cloud_run --project workagent-489314 --region=us-west1 --service_name=regoagent --app_name=regoagent regoagent/.
